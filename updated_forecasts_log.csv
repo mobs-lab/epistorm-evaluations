@@ -2375,4 +2375,28 @@ data/predictions/Xi_lab-Agents_Adapt/2026-11-28-Xi_lab-Agents_Adapt.csv
 data/predictions/Xi_lab-GLEAM_AI/2026-11-28-Xi_lab-GLEAM_AI.csv
 data/predictions/Xi_lab-GLEAM_AI_hybrid/2026-11-28-Xi_lab-GLEAM_AI_hybrid.csvdate 2026-11-28_21:06:53date 2026-12-02_06:05:39
 data/predictions/CADPH-FluCAT_HJudge_BU/2026-11-28-CADPH-FluCAT_HJudge_BU.csv
-data/predictions/CADPH-FluCAT_HJudge_TD/2026-11-28-CADPH-FluCAT_HJudge_TD.csvdate 2026-12-02_09:05:24date 2026-12-02_12:05:56date 2026-12-02_15:04:25date 2026-12-02_18:05:50
+data/predictions/CADPH-FluCAT_HJudge_TD/2026-11-28-CADPH-FluCAT_HJudge_TD.csvdate 2026-12-02_09:05:24date 2026-12-02_12:05:56date 2026-12-02_15:04:25date 2026-12-02_18:05:50date 2026-12-02_21:04:47
+data/predictions/CEPH-Rtrend_dyn/2026-12-05-CEPH-Rtrend_dyn.csv
+data/predictions/CMU-TimeSeries/2026-12-05-CMU-TimeSeries.csv
+data/predictions/CMU-TimeSeries_Cal/2026-12-05-CMU-TimeSeries_Cal.csv
+data/predictions/Cornell_JHU-SCARCHhierarSIR/2026-12-05-Cornell_JHU-SCARCHhierarSIR.csv
+data/predictions/Cornell_JHU-hierarchSIR/2026-12-05-Cornell_JHU-hierarchSIR.csv
+data/predictions/FluSight-base_seasonal/2026-12-05-FluSight-base_seasonal.csv
+data/predictions/FluSight-baseline/2026-12-05-FluSight-baseline.csv
+data/predictions/FluSight-equal_cat/2026-12-05-FluSight-equal_cat.csv
+data/predictions/Gatech-ensemble_prob/2026-12-05-Gatech-ensemble_prob.csv
+data/predictions/HallAI-FluTrend/2026-12-05-HallAI-FluTrend.csv
+data/predictions/LUcompUncertLab-puca/2026-12-05-LUcompUncertLab-puca.csv
+data/predictions/NAU_PyBNF-GroundHogCGR/2026-12-05-NAU_PyBNF-GroundHogCGR.csv
+data/predictions/NAU_PyBNF-OracleSIHRS/2026-12-05-NAU_PyBNF-OracleSIHRS.csv
+data/predictions/NEU_ISI-AdaptiveEnsemble/2026-12-05-NEU_ISI-AdaptiveEnsemble.csv
+data/predictions/NEU_ISI-FluBcast/2026-12-05-NEU_ISI-FluBcast.csv
+data/predictions/NU_Baselines-logrw/2026-12-05-NU_Baselines-logrw.parquet
+data/predictions/NU_Baselines-naive/2026-12-05-NU_Baselines-naive.parquet
+data/predictions/PLANET_NEU-ClaudeScience/2026-12-05-PLANET_NEU-ClaudeScience.csv
+data/predictions/PSI-CAT_MOA/2026-12-05-PSI-CAT_MOA.csv
+data/predictions/SahilLab-Trio/2026-12-05-SahilLab-Trio.csv
+data/predictions/UMass-axial_r2/2026-12-05-UMass-axial_r2.csv
+data/predictions/UMass-peakGB/2026-12-05-UMass-peakGB.csv
+data/predictions/bayvaxbio-CountCast/2026-12-05-bayvaxbio-CountCast.csv
+data/predictions/docxology-panelqr/2026-12-05-docxology-panelqr.csv
