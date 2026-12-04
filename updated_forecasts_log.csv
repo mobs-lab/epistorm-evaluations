@@ -2466,4 +2466,6 @@ data/predictions/FluSight-lop_norm/2026-12-05-FluSight-lop_norm.csv
 data/predictions/FluSight-trained_mean/2026-12-05-FluSight-trained_mean.csv
 data/predictions/FluSight-trained_med/2026-12-05-FluSight-trained_med.csv
 data/predictions/MTsim-FluCast/2026-12-05-MTsim-FluCast.csvdate 2026-12-03_18:04:38
-data/predictions/FluSight-HJudge_ensemble/2026-12-05-FluSight-HJudge_ensemble.csvdate 2026-12-03_21:04:22
+data/predictions/FluSight-HJudge_ensemble/2026-12-05-FluSight-HJudge_ensemble.csvdate 2026-12-03_21:04:22date 2026-12-04_21:07:10
+data/predictions/CADPH-FluCAT_HJudge_BU/2026-12-05-CADPH-FluCAT_HJudge_BU.csv
+data/predictions/CADPH-FluCAT_HJudge_TD/2026-12-05-CADPH-FluCAT_HJudge_TD.csv
