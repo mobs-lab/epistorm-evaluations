@@ -2555,4 +2555,10 @@ data/predictions/Xi_lab-Agents/2026-12-12-Xi_lab-Agents.csv
 data/predictions/Xi_lab-Agents_Adapt/2026-12-12-Xi_lab-Agents_Adapt.csv
 data/predictions/Xi_lab-GLEAM_AI/2026-12-12-Xi_lab-GLEAM_AI.csv
 data/predictions/Xi_lab-GLEAM_AI_hybrid/2026-12-12-Xi_lab-GLEAM_AI_hybrid.csv
-data/predictions/reasonspire-lagQR/2026-12-12-reasonspire-lagQR.csvdate 2026-12-10_09:05:03
+data/predictions/reasonspire-lagQR/2026-12-12-reasonspire-lagQR.csvdate 2026-12-10_09:05:03date 2026-12-10_12:05:54
+data/predictions/FluSight-baseline_cat/2026-12-12-FluSight-baseline_cat.csv
+data/predictions/FluSight-ens_q_cat/2026-12-12-FluSight-ens_q_cat.csv
+data/predictions/FluSight-ensemble/2026-12-12-FluSight-ensemble.csv
+data/predictions/FluSight-lop_norm/2026-12-12-FluSight-lop_norm.csv
+data/predictions/FluSight-trained_mean/2026-12-12-FluSight-trained_mean.csv
+data/predictions/FluSight-trained_med/2026-12-12-FluSight-trained_med.csv
