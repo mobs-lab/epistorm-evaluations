@@ -2574,4 +2574,16 @@ data/predictions/MetroCast-ensemble/2026-11-28-MetroCast-ensemble.csv
 data/predictions/MetroCast-ensemble/2026-12-05-MetroCast-ensemble.csv
 data/predictions/MetroCast-ensemble/2026-12-12-MetroCast-ensemble.csv
 data/predictions/UGA_CEID-Walk/2026-12-19-UGA_CEID-Walk.csv
-data/predictions/UGA_CEID-auto_AVG_LB/2026-12-19-UGA_CEID-auto_AVG_LB.csv
+data/predictions/UGA_CEID-auto_AVG_LB/2026-12-19-UGA_CEID-auto_AVG_LB.csvdate 2026-12-16_21:03:53
+data/predictions/Cornell_JHU-SCARCHhierarSIR/2026-12-19-Cornell_JHU-SCARCHhierarSIR.csv
+data/predictions/Cornell_JHU-hierarchSIR/2026-12-19-Cornell_JHU-hierarchSIR.csv
+data/predictions/FluSight-base_seasonal/2026-12-19-FluSight-base_seasonal.csv
+data/predictions/FluSight-baseline/2026-12-19-FluSight-baseline.csv
+data/predictions/FluSight-equal_cat/2026-12-19-FluSight-equal_cat.csv
+data/predictions/HallAI-FluTrend/2026-12-19-HallAI-FluTrend.csv
+data/predictions/LUcompUncertLab-puca/2026-12-19-LUcompUncertLab-puca.csv
+data/predictions/NU-EMBERS/2026-12-19-NU-EMBERS.csv
+data/predictions/NU-EMBERS_MELT/2026-12-19-NU-EMBERS_MELT.csv
+data/predictions/UMass-peakGB/2026-12-19-UMass-peakGB.csv
+data/predictions/docxology-panelqr/2026-12-19-docxology-panelqr.csv
+data/predictions/nkrishna-weekly/2026-12-19-nkrishna-weekly.csv
