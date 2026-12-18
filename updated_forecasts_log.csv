@@ -2671,4 +2671,5 @@ data/predictions/FluSight-trained_med/2026-12-19-FluSight-trained_med.csv
 data/predictions/YHatLabs-Chakra/2026-12-19-YHatLabs-Chakra.csvdate 2026-12-17_18:03:46
 data/predictions/FluSight-HJudge_ensemble/2026-12-19-FluSight-HJudge_ensemble.csvdate 2026-12-17_21:03:47
 data/predictions/CADPH-FluCAT_HJudge_BU/2026-12-19-CADPH-FluCAT_HJudge_BU.csv
-data/predictions/CADPH-FluCAT_HJudge_TD/2026-12-19-CADPH-FluCAT_HJudge_TD.csv
+data/predictions/CADPH-FluCAT_HJudge_TD/2026-12-19-CADPH-FluCAT_HJudge_TD.csvdate 2026-12-18_21:11:09
+data/predictions/MetroCast-ensemble/2026-12-19-MetroCast-ensemble.csv
