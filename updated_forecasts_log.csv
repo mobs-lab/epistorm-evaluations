@@ -2672,4 +2672,13 @@ data/predictions/YHatLabs-Chakra/2026-12-19-YHatLabs-Chakra.csvdate 2026-12-17_1
 data/predictions/FluSight-HJudge_ensemble/2026-12-19-FluSight-HJudge_ensemble.csvdate 2026-12-17_21:03:47
 data/predictions/CADPH-FluCAT_HJudge_BU/2026-12-19-CADPH-FluCAT_HJudge_BU.csv
 data/predictions/CADPH-FluCAT_HJudge_TD/2026-12-19-CADPH-FluCAT_HJudge_TD.csvdate 2026-12-18_21:11:09
-data/predictions/MetroCast-ensemble/2026-12-19-MetroCast-ensemble.csvdate 2026-12-19_21:05:40date 2026-12-23_06:04:27date 2026-12-23_09:04:58date 2026-12-23_12:04:23date 2026-12-23_15:03:56date 2026-12-23_18:05:08
+data/predictions/MetroCast-ensemble/2026-12-19-MetroCast-ensemble.csvdate 2026-12-19_21:05:40date 2026-12-23_06:04:27date 2026-12-23_09:04:58date 2026-12-23_12:04:23date 2026-12-23_15:03:56date 2026-12-23_18:05:08date 2026-12-23_21:03:47
+data/predictions/Cornell_JHU-hierarchSIR/2026-12-26-Cornell_JHU-hierarchSIR.csv
+data/predictions/HallAI-FluTrend/2026-12-26-HallAI-FluTrend.csv
+data/predictions/NU_Baselines-logrw/2026-12-26-NU_Baselines-logrw.parquet
+data/predictions/NU_Baselines-naive/2026-12-26-NU_Baselines-naive.parquet
+data/predictions/NU_Baselines-trend/2026-12-26-NU_Baselines-trend.parquet
+data/predictions/SahilLab-Trio/2026-12-26-SahilLab-Trio.csv
+data/predictions/UGA_CEID-Walk/2026-12-26-UGA_CEID-Walk.csv
+data/predictions/UGA_CEID-auto_AVG_LB/2026-12-26-UGA_CEID-auto_AVG_LB.csv
+data/predictions/nkrishna-weekly/2026-12-26-nkrishna-weekly.csv

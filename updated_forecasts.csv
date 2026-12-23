@@ -1,1 +1,10 @@
 file
+data/predictions/Cornell_JHU-hierarchSIR/2026-12-26-Cornell_JHU-hierarchSIR.csv
+data/predictions/HallAI-FluTrend/2026-12-26-HallAI-FluTrend.csv
+data/predictions/NU_Baselines-logrw/2026-12-26-NU_Baselines-logrw.parquet
+data/predictions/NU_Baselines-naive/2026-12-26-NU_Baselines-naive.parquet
+data/predictions/NU_Baselines-trend/2026-12-26-NU_Baselines-trend.parquet
+data/predictions/SahilLab-Trio/2026-12-26-SahilLab-Trio.csv
+data/predictions/UGA_CEID-Walk/2026-12-26-UGA_CEID-Walk.csv
+data/predictions/UGA_CEID-auto_AVG_LB/2026-12-26-UGA_CEID-auto_AVG_LB.csv
+data/predictions/nkrishna-weekly/2026-12-26-nkrishna-weekly.csv
