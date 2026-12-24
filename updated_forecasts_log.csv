@@ -2706,4 +2706,23 @@ data/predictions/UMass-peakGB/2026-12-26-UMass-peakGB.csv
 data/predictions/UMass-trends_ensemble/2026-12-26-UMass-trends_ensemble.parquet
 data/predictions/YHatLabs-Chakra/2026-12-26-YHatLabs-Chakra.csv
 data/predictions/kawrydav-halfhalf/2026-12-26-kawrydav-halfhalf.csv
-data/predictions/reasonspire-lagQR/2026-12-26-reasonspire-lagQR.csvdate 2026-12-24_09:04:42date 2026-12-24_12:05:01
+data/predictions/reasonspire-lagQR/2026-12-26-reasonspire-lagQR.csvdate 2026-12-24_09:04:42date 2026-12-24_12:05:01date 2026-12-24_15:04:06
+data/predictions/AAdeoye-GBQR/2026-12-26-AAdeoye-GBQR.csv
+data/predictions/AAdeoye-GrowthModels/2026-12-26-AAdeoye-GrowthModels.csv
+data/predictions/BYFlu-STMGGP/2026-12-26-BYFlu-STMGGP.csv
+data/predictions/CU-ensemble/2026-12-26-CU-ensemble.csv
+data/predictions/Epistorm-Ensemble_Flu/2026-12-26-Epistorm-Ensemble_Flu.csv
+data/predictions/EvaBAV-Mix/2026-12-26-EvaBAV-Mix.csv
+data/predictions/EvaBAV-XR/2026-12-26-EvaBAV-XR.csv
+data/predictions/MIGHTE-Base/2026-12-26-MIGHTE-Base.csv
+data/predictions/MIGHTE-Linear/2026-12-26-MIGHTE-Linear.csv
+data/predictions/MIGHTE-Nsemble/2026-12-26-MIGHTE-Nsemble.csv
+data/predictions/NAU-epymorph/2026-12-26-NAU-epymorph.csv
+data/predictions/OHTJHU-BM/2026-12-26-OHTJHU-BM.csv
+data/predictions/OHTJHU-FLUFFHEAD/2026-12-26-OHTJHU-FLUFFHEAD.csv
+data/predictions/PSI-PROF/2026-12-26-PSI-PROF.parquet
+data/predictions/PSI-PROF_MOA/2026-12-26-PSI-PROF_MOA.parquet
+data/predictions/UCB_Stat-LLMagent/2026-12-26-UCB_Stat-LLMagent.csv
+data/predictions/VTSanghani-PRIME/2026-12-26-VTSanghani-PRIME.csv
+data/predictions/bayvaxbio-CountCast/2026-12-26-bayvaxbio-CountCast.csv
+data/predictions/docxology-panelqr/2026-12-26-docxology-panelqr.csv
