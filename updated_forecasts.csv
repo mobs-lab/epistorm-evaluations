@@ -1,13 +1,1 @@
 file
-data/predictions/Google_SAI-FluEns/2027-01-02-Google_SAI-FluEns.csv
-data/predictions/HallAI-FluTrend/2027-01-02-HallAI-FluTrend.csv
-data/predictions/LUcompUncertLab-puca/2027-01-02-LUcompUncertLab-puca.csv
-data/predictions/NEU_ISI-AdaptiveEnsemble/2027-01-02-NEU_ISI-AdaptiveEnsemble.csv
-data/predictions/NEU_ISI-FluBcast/2027-01-02-NEU_ISI-FluBcast.csv
-data/predictions/NU_Baselines-logrw/2027-01-02-NU_Baselines-logrw.parquet
-data/predictions/NU_Baselines-naive/2027-01-02-NU_Baselines-naive.parquet
-data/predictions/NU_Baselines-trend/2027-01-02-NU_Baselines-trend.parquet
-data/predictions/PSI-CAT_MOA/2027-01-02-PSI-CAT_MOA.csv
-data/predictions/SahilLab-Trio/2027-01-02-SahilLab-Trio.csv
-data/predictions/YHatLabs-Chakra/2027-01-02-YHatLabs-Chakra.csv
-data/predictions/docxology-panelqr/2027-01-02-docxology-panelqr.csv
